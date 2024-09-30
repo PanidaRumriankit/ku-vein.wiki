@@ -1,11 +1,11 @@
 The main page is the initial page users see when they visit the website.
 
-[!image]()
+[!To be added]()
 
 Overall features
 
-[!image]()
+[!To be added]()
 
 The review, Q&A, and notes section will appear when users search for a subject.
 
-[!image]()
+[!To be added]()
