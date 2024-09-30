@@ -9,3 +9,4 @@
 | As a university student, I want to browse and search for subject reviews by course title so I can make informed decisions about the subjects I want to enroll in. | Users can search for subjects by title.|
 | As a university student, I want to know what resources are recommended that I should study outside of class | Users can see others' reviews on each course. |
 | As an alumnus, I want to give additional advices on existing post such as recommended resources, or youtube videos. | Users can leave comments on others' reviews. |
+| As a student with photosensitive eyes, bright light hurts my eyes. Please implement a dark mode to make the website easier on my eyes. | Users should be able to switch between light and dark mode. |
