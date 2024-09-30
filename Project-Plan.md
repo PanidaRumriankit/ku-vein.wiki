@@ -1,4 +1,4 @@
-# KU Polls Project Plan 
+# KU Vein Project Plan 
 
 Author:  Phiranath Po-Ngern    
 Revised: 20-08-2024
