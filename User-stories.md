@@ -6,3 +6,4 @@
 | As a teacher, I want to see suggestions for resources, tools, or teaching strategies based on student reviews to enhance my course delivery.| Users can see others' reviews on each course.|
 | As an alumnus, I want to know how the course has changed so far to help the junior.| There will be a Q&A section for each course.|
 | As an alumnus, I want to share my summary for each course I have passed to help the junior.| There will be a sharing section for each course.|
+| As a university student, I want to browse and search for subject reviews by course title so I can make informed decisions about the subjects I want to enroll in. | Users can search for subjects by title.
