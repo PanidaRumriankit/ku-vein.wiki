@@ -9,5 +9,5 @@ This document is a coding guideline for the KU-Vein project to ensure consistenc
 - Pycharm
 - Visual Studio Code
 
-### Standard Conventional
+### Conventional Standard
 - [Standard Commit Message](https://medium.com/front-end-weekly/how-to-write-good-git-commit-messages-like-a-pro-2c12f01569d9)
