@@ -12,6 +12,6 @@ This document is a coding guideline for the KU-Vein project to ensure consistenc
 - ops: Commits, that affect operational components like infrastructure, deployment, backup, recovery...
 - chore: Miscellaneous commits e.g. modifying .gitignore
 
-[reference](https://medium.com/front-end-weekly/how-to-write-good-git-commit-messages-like-a-pro-2c12f01569d9)
+[commit message style reference](https://medium.com/front-end-weekly/how-to-write-good-git-commit-messages-like-a-pro-2c12f01569d9)
 ### Indentation
 - Uses 4 spaces for indentation.
