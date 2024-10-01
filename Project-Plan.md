@@ -54,7 +54,7 @@ Each iteration starts on Monday and ends on Sunday.
 
 |   Week    | Major Work and Features |
 |:---------:|-------------------------|
-|     1     | Learn the fundamentals of creating a web application using Node.js. |
+|     1     | Add starter code for Django |
 |           | App displays a list of recent course reviews. |
 |           | Visitors can choose a course and create one on it.|
 |           | Apply page styling. |
