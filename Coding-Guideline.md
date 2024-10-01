@@ -2,8 +2,8 @@ This document is a coding guideline for the KU-Vein project to ensure consistenc
 
 ### Coding Language and Framework
 - Python 3.11 or newer
-- Django for backend
-- React.js, Next.js, and TailwindCSS for frontend
+- Django for backend framework
+- React.js, Next.js, and TailwindCSS for frontend framework
 
 ### IDE
 - Pycharm
