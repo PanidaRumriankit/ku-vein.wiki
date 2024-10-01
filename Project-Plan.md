@@ -11,20 +11,6 @@ The project will produce a web application for conducting course reviews at Kase
 
 The development process will use an iterative process. Each iteration lasts one week starting on Monday and ending on Sunday. There will be a weekly meeting online on our Discord server every Wednesday afternoon, and a discussion about the project will be held every morning before class.
 
-## Project Documents
-
-Project documents and technical documents are stored in the project wiki on GitHub.
-
-Project documents include:
-- [[Project Plan]]
-- [[Requirements]]
-- [[Vision and Scope]] statement
-- [[Mockup UI]]
-- [[Coding Guideline]]
-- Iteration Plan for each iteration
-- Summary of Retrospectives
-- Software design documents
-
 Tasks and other work for each iteration are recorded in a Github Project attached to the repository. The Github Project contains a Task Board for each iteration. 
 
 The GitHub issue tracker is used to record defects and other issues. 
