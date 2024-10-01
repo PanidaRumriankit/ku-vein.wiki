@@ -57,4 +57,4 @@ Each iteration starts on Monday and ends on Sunday.
 |     1     | Add starter code for Django |
 |           | App displays a list of recent course reviews. |
 |           | Visitors can choose a course and create one on it.|
-|           | Apply page styling. |
+|           | Apply a simple page styling for the main page. |
