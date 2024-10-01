@@ -1,15 +1,15 @@
 # KU Vein Project Plan 
 
 Author:  Phiranath Po-Ngern    
-Revised: 30-09-2024
+Revised: 01-10-2024
 
 ## Statement of Work
 
-The project will produce a web application for conducting course reviewing in Kasetsart University. The application should be runnable on Windows, Linux, or MacOS hosts containing the required software.
+The project will produce a web application for conducting course reviews at Kasetsart University. The application should be runnable on Windows, Linux, or MacOS hosts containing the required software.
 
 ## Development Process
 
-The development process will use an iterative process. Each iteration has a length of one week starting on Monday and ending on Sunday.
+The development process will use an iterative process. Each iteration lasts one week starting on Monday and ending on Sunday. There will be a weekly meeting online on our Discord server every Wednesday, and a discussion about the project will be held every morning before class.
 
 ## Project Documents
 
@@ -19,6 +19,8 @@ Project documents include:
 - [[Project Plan]]
 - [[Requirements]]
 - [[Vision and Scope]] statement
+- [[Mockup UI]]
+- [[Coding Guidline]]
 - Iteration Plan for each iteration
 - Summary of Retrospectives
 - Software design documents
