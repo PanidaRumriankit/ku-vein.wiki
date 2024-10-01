@@ -14,7 +14,8 @@
 
 ## Tools/Frameworks
 1. GitHub
-2. NodeJS
-3. NextJS
-4. ReactJS
+2. Express.js
+2. Node.js
+3. Next.js
+4. React
 5. TailwindCSS
