@@ -9,9 +9,6 @@
 8. Users with accounts can save reviews and notes as bookmarks
 9. The follow feature provides notifications to followers whenever the users they follow post new notes.
 
-## Optional Features
-1. Switching between Dark mode and Light mode.
-
 ## Tools/Frameworks
 1. GitHub
 2. Django
