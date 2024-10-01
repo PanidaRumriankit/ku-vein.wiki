@@ -43,7 +43,7 @@ Each iteration starts on Monday and ends on Sunday.
 
 ## Technology and Tools
 
-- The application is written in Javascript using the Node.js web framework.
+- The application is written in Python using the Django web framework.
 - Github Wiki for project documents.
 - Github Project for backlog, task planning, and iteration task boards.
 - Visual Studio for coding and running tests.
