@@ -1,7 +1,15 @@
 # KU-Vein Wiki
-## Documents
-- [[Vision and Scope]]
-- [[Requirements]]
+
+## Project Documents
+
+Project documents and technical documents are stored in the project wiki on GitHub.
+
+Project documents include:
 - [[Project Plan]]
-- [[User Stories]]
+- [[Requirements]]
+- [[Vision and Scope]] statement
 - [[Mockup UI]]
+- [[Coding Guideline]]
+- Iteration Plan for each iteration
+- Summary of Retrospectives
+- Software design documents
