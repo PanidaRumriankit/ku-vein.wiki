@@ -1,23 +1,23 @@
 This document is a coding guideline for the KU-Vein project to ensure consistency and maintainability.
 
-### Naming Convention
-For Python
+## Naming Convention
+### For Python
 ```md
 Files name: Snake case `file_name.py`
-Local variable: Snake case `var_name`
+Local variable and functions: Snake case `var_name` / `function_name`
 Global variable: Uppercase `VARNAME`
 Class name: Pascal case `VarName`
 ```
 
-For Javascript
+### For Javascript
 ```md
 Files name: Pascal case `FileName.js`
-Local variable: Pascal case `VarName`
+Local variable and functions: Camel case `varName` / `functionName`
 Global variable: Uppercase `VARNAME`
 Class name: Pascal case `VarName`
 ```
 
-### Using if else
+## Using if else
 Uses if else for JavaScript only in this format
 ```Javascript
 if (condition) 
@@ -30,7 +30,7 @@ else
 }
 ```
 
-### Commit messages
+## Commit messages
 - feat: Commits, which adds a new feature
 - fix: Commits, that fixes a bug
 - refactor: Commits, that rewrite/restructure your code, however, do not change any behavior
@@ -43,5 +43,6 @@ else
 - chore: Miscellaneous commits e.g. modifying .gitignore
 
 [commit message style reference](https://medium.com/front-end-weekly/how-to-write-good-git-commit-messages-like-a-pro-2c12f01569d9)
-### Indentation
+
+## Indentation
 - Uses 4 spaces for indentation.
