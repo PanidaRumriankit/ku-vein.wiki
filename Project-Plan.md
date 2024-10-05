@@ -2,7 +2,7 @@
 
 Author:  Phiranath Po-Ngern
 
-Revised: 01-10-2024
+Revised: 05-10-2024
 
 ## Statement of Work
 
@@ -10,7 +10,7 @@ The project will produce a web application for conducting course reviews at Kase
 
 ## Development Process
 
-The development process will use an iterative process. Each iteration lasts one week starting on Monday and ending on Sunday. There will be a weekly meeting online on our Discord server every Wednesday afternoon, and a discussion about the project will be held every morning before class.
+The development process will use an iterative process. Each iteration lasts one week starting on Monday and ending on Sunday. There will be a weekly meeting online on our Discord server every Sunday afternoon, and a discussion about the project will be held every morning before class.
 
 Tasks and other work for each iteration are recorded in a Github Project attached to the repository. The Github Project contains a Task Board for each iteration. 
 
