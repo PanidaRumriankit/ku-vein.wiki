@@ -14,16 +14,16 @@ The development process will use an iterative process. Each iteration lasts one 
 
 Tasks and other work for each iteration are recorded in a Github Project attached to the repository. The Github Project contains a Task Board for each iteration. 
 
-The GitHub issue tracker is used to record defects and other issues. 
+The GitHub issue tracker is used to record defects and other issues.
 
 ## Workflow
 
 Each iteration starts on Monday and ends on Sunday. 
 
-- At the start of each iteration, the Vision, Project Plan, and Requirements are reviewed and updated. 
+- The Vision, Project Plan, and Requirements are reviewed and updated at the start of each iteration. 
 - A goal for the iteration and at least 1 milestone are defined and written in the Iteration Plan.
-- Major work for the iteration is defined and recorded in the Iteration Plan.
-- The application design is reviewed and revised (if needed) for new features to be added. 
+- The Iteration Plan defines and records major work for the iteration.
+- The application design is reviewed and revised (if needed) to add new features. 
 - The Iteration Plan, including the goal, milestone(s), and major work, is added to the wiki.
 - Tasks are defined and written in the Project Backlog on GitHub.
 - A GitHub *Task Board* for this iteration is created to track work in this iteration.
@@ -41,7 +41,8 @@ Each iteration starts on Monday and ends on Sunday.
 
 |   Week    | Major Work and Features |
 |:---------:|-------------------------|
-|     1     | Add starter code for Django |
+|     1     | Add documents for the project. |
+|     2     | Add starter code for Python Django and React.js. |
 |           | App displays a list of recent course reviews. |
-|           | Visitors can choose a course and create one on it.|
+|           | Visitors can choose a course and create one on it. |
 |           | Apply a simple page styling for the main page. |
