@@ -46,3 +46,4 @@ Each iteration starts on Monday and ends on Sunday.
 |           | App displays a list of recent course reviews. |
 |           | Visitors can choose a course and create one on it. |
 |           | Apply a simple page styling for the main page. |
+|     2     | Add an authentication method for visitors to review the course. |
