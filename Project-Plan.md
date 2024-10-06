@@ -2,7 +2,7 @@
 
 Author:  Phiranath Po-Ngern
 
-Revised: 05-10-2024
+Revised: 06-10-2024
 
 ## Statement of Work
 
@@ -41,8 +41,8 @@ Each iteration starts on Monday and ends on Sunday.
 
 |   Week    | Major Work and Features |
 |:---------:|-------------------------|
-|     1     | Add documents for the project. |
-|     2     | Add starter code for Python Django and React.js. |
+|   Before  | Add documents for the project. |
+|     1     | Add starter code for Python Django and React.js. |
 |           | App displays a list of recent course reviews. |
 |           | Visitors can choose a course and create one on it. |
 |           | Apply a simple page styling for the main page. |
