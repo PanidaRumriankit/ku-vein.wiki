@@ -10,6 +10,7 @@ Project documents include:
 - [[Vision and Scope]] statement
 - [[Mockup UI]]
 - [[Coding Guideline]]
+- [[Use Cases]]
 - Iteration Plan for each iteration
 - Summary of Retrospectives
 - Software design documents
