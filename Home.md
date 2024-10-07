@@ -11,6 +11,11 @@ Project documents include:
 - [[Mockup UI]]
 - [[Coding Guideline]]
 - [[Use Cases]]
-- Iteration Plan for each iteration
 - Summary of Retrospectives
 - Software design documents
+
+Iteration Plans
+- [[Iteration 1 Plan]]
+- [[Iteration 2 Plan]]
+- [[Iteration 3 Plan]]
+- [[Iteration 4 Plan]]
