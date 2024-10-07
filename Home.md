@@ -11,6 +11,7 @@ Project documents and technical documents are stored in the project wiki on GitH
 - [[Mockup UI]]
 - [[Coding Guideline]]
 - [[Use Cases]]
+- [[Domain Diagram]]
 - Summary of Retrospectives
 - Software design documents
 
