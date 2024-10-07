@@ -4,7 +4,7 @@
 
 Project documents and technical documents are stored in the project wiki on GitHub.
 
-### Project documents include:
+### Project documents include
 - [[Project Plan]]
 - [[Requirements]]
 - [[Vision and Scope]]
