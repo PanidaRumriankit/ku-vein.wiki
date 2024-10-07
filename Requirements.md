@@ -14,6 +14,7 @@
 ## Tools/Frameworks
 1. GitHub
 2. Django
-3. Next.js
-4. React
-5. TailwindCSS
+3. Node.js
+4. Next.js
+5. React.js
+6. TailwindCSS
