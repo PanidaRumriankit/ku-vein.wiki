@@ -11,7 +11,6 @@ Project documents and technical documents are stored in the project wiki on GitH
 - [[Mockup UI]]
 - [[Coding Guideline]]
 - [[Use Cases]]
-- [[Domain Diagram]]
 - Summary of Retrospectives
 - Software design documents
 
@@ -20,3 +19,6 @@ Project documents and technical documents are stored in the project wiki on GitH
 - [[Iteration 2 Plan]]
 - [[Iteration 3 Plan]]
 - [[Iteration 4 Plan]]
+
+### Diagrams
+- [[Domain Diagram]]
