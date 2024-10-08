@@ -44,6 +44,6 @@ Each iteration starts on Monday and ends on Sunday.
 |   Before  | Add documents for the project. |
 |     1     | Add starter code for Python Django and React.js. |
 |           | App displays a list of recent course reviews. |
-|           | Visitors can choose a course and create one on it. |
+|           | Visitors can choose a course and create reviews on it. |
 |           | Apply a simple page styling for the main page. |
 |     2     | Add an authentication method for visitors to review the course. |
