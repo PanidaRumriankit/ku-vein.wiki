@@ -45,4 +45,7 @@ else
 [commit message style reference](https://medium.com/front-end-weekly/how-to-write-good-git-commit-messages-like-a-pro-2c12f01569d9)
 
 ## Indentation
+Backend
 - Uses 4 spaces for indentation.
+Frontend
+- Uses 2 spaces for indentation.
