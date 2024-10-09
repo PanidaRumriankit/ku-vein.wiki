@@ -1,6 +1,11 @@
 This document is a coding guideline for the KU-Vein project to ensure consistency and maintainability.
 
 ## Naming Convention
+### Branch naming
+```md
+Kebab case: newly-create-branch
+```
+
 ### For Python
 ```md
 Files name: Snake case `file_name.py`
