@@ -6,7 +6,7 @@
 5. Users can report reviews that are against the rules, for example, hate, abuse, violence, privacy, etc.
 6. There are Q&A section and sharing section for each course.
 7. Users with accounts can save reviews and notes as bookmarks.
-8. The follow feature provides notifications to followers whenever the users they follow post new notes.
+8. The follow feature provides notifications to followers whenever the users they follow post new notes. A red dot will pop up on the icon and when clicked on the icon, the short description will appear.
 
 ## Additional Features
 1. Users can personalize their browsing experience by choosing between a dark theme or a light theme.
@@ -14,7 +14,6 @@
 ## Tools/Frameworks
 1. GitHub
 2. Django
-3. Node.js
-4. Next.js
-5. React.js
-6. TailwindCSS
+3. Next.js
+4. React.js
+5. TailwindCSS
