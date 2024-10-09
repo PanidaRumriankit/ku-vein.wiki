@@ -7,6 +7,7 @@
 6. There are Q&A section and sharing section for each course.
 7. Users with accounts can save reviews and notes as bookmarks.
 8. The follow feature provides notifications to followers whenever the users they follow post new notes. A red dot will pop up on the icon and when clicked on the icon, the short description will appear.
+9. Users can see their history on posting reviews, comments, and notes. 
 
 ## Additional Features
 1. Users can personalize their browsing experience by choosing between a dark theme or a light theme.
