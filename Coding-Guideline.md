@@ -12,7 +12,7 @@ Class name: Pascal case `VarName`
 ### For Javascript
 ```md
 Files name: Lowercase `filename.js`
-Local variable and functions: Camel case `varName`
+Local variable: Camel case `varName`
 Global variable: Uppercase `VARNAME`
 Class name and functions: Pascal case `VarName` / `FunctionName`
 ```
