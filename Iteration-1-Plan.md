@@ -10,4 +10,4 @@
 2. Sorting reviews based on the latest submissions, upvotes, or the earliest submissions to find the most relevant information.
 
 ## Acceptance Criteria
-- Working main page.
+- A working main page. The main page can show a list of reviews.
