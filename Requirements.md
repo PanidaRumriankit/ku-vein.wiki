@@ -12,9 +12,15 @@
 1. Users can personalize their browsing experience by choosing between a dark theme or a light theme.
 2. The follow feature provides notifications to followers whenever the users they follow post new notes. A red dot will pop up on the icon and when clicked on the icon, the short description will appear.
 
+## Non-functional Requirements
+1. Responsive when using Google Chrome.
+2. The application is portable for Windows and macOS.
+
 ## Tools/Frameworks
 1. GitHub
 2. Django
 3. Next.js
 4. React.js
 5. TailwindCSS
+
+![cute cat](https://cdn.pixabay.com/photo/2022/01/18/07/38/cat-6946505_1280.jpg)
