@@ -22,5 +22,3 @@
 3. Next.js
 4. React.js
 5. TailwindCSS
-
-![cute cat](https://cdn.pixabay.com/photo/2022/01/18/07/38/cat-6946505_1280.jpg)
