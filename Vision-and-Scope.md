@@ -27,7 +27,7 @@ Our product provides a website for reading and writing reviews, giving a vote on
 4. Default sorting reviews based on the latest submissions. Users can also sort reviews by upvotes or the earliest submissions to find the most relevant information.
 5. Users can report reviews that are against the rules, for example, hate, abuse, violence, privacy, etc.
 6. There are Q&A section and sharing section for each course.
-7. Users with accounts can save reviews and notes as bookmarks
+7. Users with accounts can save notes as bookmarks
 ### 2.3. Additional Features
 1. The follow feature provides notifications to followers whenever the users they follow post new notes. A red dot will pop up on the icon and when clicked on the icon, the short description will appear.
 2. Users can personalize their browsing experience by choosing between a dark theme or a light theme.
