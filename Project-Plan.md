@@ -2,7 +2,7 @@
 
 Author:  Phiranath Po-Ngern
 
-Revised: 09-10-2024
+Revised: 27-10-2024
 
 ## Statement of Work
 
@@ -47,3 +47,9 @@ Each iteration starts on Monday and ends on Sunday.
 |           | Visitors can choose a course and create reviews on it. |
 |           | Apply a simple page styling for the main page. |
 |     2     | Add an authentication method for visitors to review the course. |
+|           | Add main components to the main page. |
+|     3     | Add a sorting feature to the reviews. |
+|           | Add a login feature for visitors to log in. |
+|           | Users can create reviews. |
+|     4     | Add course page and routing. |
+|           | Add user profile page. |
