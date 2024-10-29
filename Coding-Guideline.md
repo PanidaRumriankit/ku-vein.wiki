@@ -46,7 +46,9 @@ else
 - build: Commits, that affect build components like build tool, ci pipeline, dependencies, project version, ...
 - ops: Commits, that affect operational components like infrastructure, deployment, backup, recovery...
 - chore: Miscellaneous commits e.g. modifying .gitignore
-- When merging the branch use a commit message that explains the process such as `Merge 'branch_name' branch into main`.
+- When merging the branch use a commit message that explains the process such as
+  - ```Merge 'branch_name' branch into main```
+  - ```Merge branch_name into main```
 
 [commit message style reference](https://medium.com/front-end-weekly/how-to-write-good-git-commit-messages-like-a-pro-2c12f01569d9)
 
