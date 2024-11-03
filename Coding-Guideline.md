@@ -25,12 +25,9 @@ Class name and functions: Pascal case `VarName` / `FunctionName`
 ## Using if else
 Uses if else for JavaScript only in this format
 ```Javascript
-if (condition) 
-{
+if (condition) {
   // codes
-}
-else 
-{
+} else {
   // codes
 }
 ```
