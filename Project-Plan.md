@@ -53,3 +53,14 @@ Each iteration starts on Monday and ends on Sunday.
 |           | Users can create reviews. |
 |     4     | Add course page and routing. |
 |           | Add user profile page. |
+|     5     | Deploy frontend. |
+|           | Profile page and Follow feature. |
+|     6     | Clickable username on review card. |
+|           | Add banner color for each faculty. |
+|           | Bookmark feature for backend. |
+|           | Deploy backend. |
+|     7     | User can edit Review/Q&A/Note. |
+|           | User can delete their Review/Q&A/Note. |
+|     8     | Bug Hunt. |
+|           | Revise documents. |
+|           | Prepare presentation. |
