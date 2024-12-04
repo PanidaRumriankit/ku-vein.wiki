@@ -28,3 +28,6 @@ Project documents and technical documents are stored in the project wiki on GitH
 - [[Domain Diagram]]
 - [[Deployment Diagram]]
 - [[Class Diagram]]
+
+### Slide and Presentation
+- [Canva](https://www.canva.com/design/DAGYD6_1b0Y/qpjdJH3HGg_NAJV6TajVww/edit?utm_content=DAGYD6_1b0Y&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
