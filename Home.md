@@ -24,6 +24,10 @@ Project documents and technical documents are stored in the project wiki on GitH
 - [[Iteration 7 Plan]]
 
 
+### API Docs
+
+yourbackendlink/api/docs
+
 ### Diagrams
 - [[Domain Diagram]]
 - [[Deployment Diagram]]
